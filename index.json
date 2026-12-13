@@ -1,0 +1,28 @@
+{
+  "plugins": [
+    {
+      "id": 1,
+      "name": "ASCII Text Generator",
+      "version": "1.2.0",
+      "author": "@Maratichka",
+      "description": {
+        "ru": "Генератор ASCII-текста: 973 FIGlet-шрифта, выбор ширины строки и копирование.",
+        "en": "ASCII text generator: 973 FIGlet fonts, line width selection and copy."
+      },
+      "file": "ascii_text_generator.dolphyplugin",
+      "updated_at": "2026-12-13T10:13:19Z"
+    },
+    {
+      "id": 2,
+      "name": "Dolphy Language",
+      "version": "2.1.0",
+      "author": "@Maratichka",
+      "description": {
+        "ru": "Язык интерфейса Dolphy: 30 языков, онлайн-перевод и фоновый перевод чужих плагинов.",
+        "en": "Dolphy interface language: 30 languages, online translation and background translation of other plugins."
+      },
+      "file": "dolphy_lang_v2_1_0.dolphyplugin",
+      "updated_at": "2026-12-13T10:13:19Z"
+    }
+  ]
+}
